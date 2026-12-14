@@ -26,7 +26,6 @@ SOURCES=(
   "C_Programming	main	README.md	docs/c/index.md"
   "tmux_cheat_sheet	main	tmux_cheat_sheet.md	docs/tmux/index.md"
   "Ansible_Playbooks	main	README.md	docs/ansible/index.md"
-  # pynetbox_examples was deleted; docs/netbox/index.md keeps its last synced copy.
 )
 
 fetch() {  # fetch <repo> <branch> <path> <dest>
