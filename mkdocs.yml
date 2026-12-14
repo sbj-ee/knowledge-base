@@ -44,7 +44,6 @@ nav:
       - tmux Cheat Sheet: tmux/index.md
   - Network Automation:
       - Ansible Playbooks: ansible/index.md
-      - NetBox (pynetbox) Examples: netbox/index.md
 
 markdown_extensions:
   - admonition

@@ -36,11 +36,6 @@ A searchable reference site aggregating selected public references from
     Reusable playbooks for server management and configuration — package management,
     OS updates, Python build prep, MySQL, and fact gathering.
 
--   :material-lan: **[NetBox (pynetbox) Examples](netbox/index.md)**
-
-    Python scripts and a reusable `netbox_utils` library for NetBox automation —
-    IP/prefix management, BGP sessions, interface operations, and VLANs.
-
 </div>
 
 ---
