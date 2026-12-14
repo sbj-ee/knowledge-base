@@ -26,7 +26,7 @@ SOURCES=(
   "C_Programming	main	README.md	docs/c/index.md"
   "tmux_cheat_sheet	main	tmux_cheat_sheet.md	docs/tmux/index.md"
   "Ansible_Playbooks	main	README.md	docs/ansible/index.md"
-  "pynetbox_examples	main	README.md	docs/netbox/index.md"
+  # pynetbox_examples was deleted; docs/netbox/index.md keeps its last synced copy.
 )
 
 fetch() {  # fetch <repo> <branch> <path> <dest>
@@ -61,6 +61,13 @@ done
 sed -i 's#](tmux_cheat_sheet\.md)#](https://github.com/sbj-ee/tmux_cheat_sheet/blob/main/tmux_cheat_sheet.md)#g' \
   "$ROOT/docs/tmux/index.md"
 sed -i 's#](EE-Book\.pdf)#](https://github.com/sbj-ee/EE_Ref/blob/main/EE-Book.pdf)#g' \
+  "$ROOT/docs/ee/index.md"
+# Same for the EPUB and companion problem-set downloads added to the EE_Ref README later.
+for f in EE-Book.epub EE-Book-Problems.pdf EE-Book-Problems.epub; do
+  sed -i "s#]($f)#](https://github.com/sbj-ee/EE_Ref/blob/main/$f)#g" "$ROOT/docs/ee/index.md"
+done
+# The README's cover image is a relative path in EE_Ref; point it at the raw file there.
+sed -i 's#src="cover-front-reference\.svg"#src="https://raw.githubusercontent.com/sbj-ee/EE_Ref/main/cover-front-reference.svg"#' \
   "$ROOT/docs/ee/index.md"
 
 echo "Done. Preview with:  uv run mkdocs serve"
